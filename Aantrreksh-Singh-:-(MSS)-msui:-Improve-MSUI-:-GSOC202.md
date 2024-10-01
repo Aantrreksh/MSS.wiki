@@ -66,7 +66,7 @@ The goal was to enhance the existing chat system within MSColab by introducing t
 * Overlay a green dot on active users' profile image in the collaborator list to visually indicate their current activity status.
 * More detailed service messages: Service messages to specify what changes was made by a collaborator in the flight-track - "waypoint {num} moved", "deleted waypoint {num}", "inserted a new waypoint", "created hexagon", "deleted waypoints x-y".
 
-
+![358892238-73f76c4f-0862-4603-a693-604585f65722](https://github.com/user-attachments/assets/d4412665-c8a0-4af3-8eca-df3ef8cb4cdb)
 
 ### Video Demonstration
 * https://fz-juelich.sciebo.de/s/OxQl62jqqbslbRm/download#.mp4
